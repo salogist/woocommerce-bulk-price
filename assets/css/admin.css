@@ -1,0 +1,20 @@
+/* Admin styles for Bulk Price Modifier */
+.bpmw-wrap {
+    max-width: 900px;
+}
+
+.bpmw-messages {
+    margin-top: 20px;
+    padding: 10px 15px;
+    border-radius: 3px;
+}
+
+.bpmw-messages.success {
+    border-left: 4px solid #46b450;
+    background: #f0fff4;
+}
+
+.bpmw-messages.error {
+    border-left: 4px solid #dc3232;
+    background: #fff0f0;
+}
